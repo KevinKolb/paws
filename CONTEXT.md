@@ -11,6 +11,11 @@ A sleep site and YouTube channel: people fall asleep to real dogs sleeping. Each
 - `dogs/<slug>/cover.jpg`: Kevin's cover still. Nap media never goes in this repo: it lives in the private R2 bucket `paws-media` behind the Worker `paws-media-gate` (`tools/media-worker/worker.js`, deployed by hand by Kevin).
 - `audio/ambience/`: rain, fireplace, fan, brown noise loops from Boring Ass Books, each with `_q` and `_m` pre-attenuated copies for iOS.
 
+## Brand (2026-12-06)
+- The name is a play on "pause". Logo: a dog paw print whose main pad carries the two-bar pause symbol (tape-recorder pause). Source: `assets/logo-mark.svg` (uses `currentColor`; apricot #f2a65a on cocoa #17110e). Icons, favicon and `assets/og-image.jpg` are rendered from it. Wordmark: PAWS in Nunito 900.
+- Tagline: "Press Paws." Look: warm lamp-lit den (cocoa, apricot, sage, rounded Nunito), deliberately unlike Boring Ass Books.
+- Marketing copy must not promise results (no "guaranteed sleep").
+
 ## Rules
 - Real dogs only. Never AI-generated dog video or sound, and the site says so.
 - Every owner signs the footage release before anything is published. Releases live in Kevin's private releases folder, never in this repo (it is public; `.gitignore` blocks `releases/`).
