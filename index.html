@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080f18">
+<meta name="description" content="Fall asleep to real dogs sleeping. Long, slow recordings of real dogs breathing, sighing and snoring. No AI, ever.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Paws">
+<meta property="og:title" content="Paws: fall asleep to real dogs sleeping">
+<meta property="og:description" content="Long, slow recordings of real dogs breathing, sighing and snoring. No AI, ever.">
+<meta name="twitter:card" content="summary">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23080f18'/%3E%3Cg fill='%23ead3a2'%3E%3Cellipse cx='32' cy='42' rx='12' ry='10'/%3E%3Cellipse cx='16' cy='28' rx='5' ry='7'/%3E%3Cellipse cx='26' cy='18' rx='5' ry='7'/%3E%3Cellipse cx='38' cy='18' rx='5' ry='7'/%3E%3Cellipse cx='48' cy='28' rx='5' ry='7'/%3E%3C/g%3E%3C/svg%3E">
+<title>Paws: fall asleep to real dogs sleeping</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Night theme, same palette and type as Boring Ass Books. */
+:root{--bg:#080f18;--card:#101a25;--surface:rgba(255,255,255,.04);--line:#ffffff20;--ink:#f5efdf;--mute:#b5bdc8;--gold:#ead3a2;--peri:#b6c8df}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.55;min-height:100vh;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1440px;margin:0 auto;padding:0 clamp(20px,5vw,76px)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+:focus-visible{outline:2px solid var(--peri);outline-offset:3px}
+.nav{position:sticky;top:0;z-index:5;background:#080f18f5;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{font:500 clamp(1.1rem,2.4vw,1.6rem) Fraunces,Georgia,serif;text-transform:uppercase;letter-spacing:.06em;color:var(--ink);text-decoration:none}
+.navlinks{display:flex;gap:20px;align-items:center}.navlinks a{color:var(--ink);text-decoration:none}.navlinks a:hover{color:var(--gold)}
+.hero{padding:clamp(60px,9vw,130px) 0 60px;background:radial-gradient(ellipse at 82% 30%,#29435c 0%,#142739 24%,transparent 62%),linear-gradient(110deg,#080f18 25%,#101e2d 80%);border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+.hero .wrap{position:relative}
+.eyebrow{color:var(--gold);letter-spacing:.24em;font-size:.75rem;margin:0 0 20px}
+.hero h1{font:500 clamp(2.6rem,6vw,5.2rem)/1.03 Fraunces,Georgia,serif;letter-spacing:-.025em;margin:0 0 18px;max-width:760px}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.tagline{font:clamp(1.1rem,2.2vw,1.5rem) Fraunces,Georgia,serif;max-width:640px;margin:0 0 26px}
+.promise{display:inline-flex;gap:8px;align-items:center;font-size:.85rem;color:var(--mute);border:1px solid var(--line);border-radius:99px;padding:7px 14px;background:var(--surface)}
+.promise b{color:var(--gold);font-weight:600}
+.moon{position:absolute;right:6%;top:-10px;width:clamp(80px,14vw,160px);opacity:.6;filter:drop-shadow(0 0 30px rgba(242,208,140,.3));pointer-events:none}
+.library{padding:10px 0 70px}
+.library-title{font:500 2rem Fraunces,Georgia,serif;margin:44px 0 0}
+.sortbar{display:flex;align-items:center;gap:8px;margin:14px 0 0;color:var(--mute);font-size:.85rem}
+.sortbar select{font:500 .85rem Inter,sans-serif;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:99px;padding:7px 12px;cursor:pointer}
+.meta{display:flex;justify-content:space-between;align-items:baseline;margin:14px 0;color:var(--mute);font-size:.88rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:24px}
+.card{display:flex;flex-direction:column;overflow:hidden;background:var(--card);border:1px solid var(--line);border-radius:12px;cursor:pointer;transition:transform .5s ease,border-color .5s}
+.card:hover{transform:translateY(-3px);border-color:rgba(182,200,223,.45)}
+.cover{position:relative;aspect-ratio:4/3;background:linear-gradient(160deg,#1d3046,#0b1420);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.cover img{width:100%;height:100%;object-fit:cover;display:block}
+.cover .ph{font:500 1.4rem Fraunces,Georgia,serif;color:#ffffff55}
+.badge{position:absolute;left:10px;top:10px;font:600 .68rem Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;background:#080f18cc;color:var(--gold);border-radius:99px;padding:4px 9px}
+.body{padding:14px 15px 16px;display:flex;flex-direction:column;gap:3px}
+.body h2{font:700 1.2rem/1.2 Fraunces,Georgia,serif;margin:0}
+.by{color:var(--gold);font-size:.84rem;margin:0}
+.hook{font-size:.86rem;color:var(--mute);margin:4px 0 0}
+.mins{font-size:.75rem;color:var(--peri);margin-top:6px}
+.empty{text-align:center;padding:50px 10px 60px;color:var(--mute);border:1px dashed var(--line);border-radius:14px}
+.empty b{display:block;color:var(--ink);font:500 1.4rem Fraunces,Georgia,serif;margin-bottom:6px}
+.about{border-top:1px solid var(--line);padding:46px 0 56px}
+.aboutgrid{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.aboutgrid{grid-template-columns:1fr 1fr;gap:56px}}
+.about h3{font:500 1.5rem Fraunces,Georgia,serif;margin:0 0 10px}
+.about p{color:var(--mute);margin:0 0 12px;max-width:620px}
+.about .real{border-left:2px solid var(--gold);padding-left:18px}
+.about .real h3{color:var(--gold)}
+.submit{display:inline-block;margin-top:6px;padding:11px 18px;border-radius:8px;background:var(--gold);color:#101722;font-weight:600;text-decoration:none}
+footer{border-top:1px solid var(--line);padding:22px 0 44px;color:#7f8a99;font-size:.82rem}
+/* Dog popup */
+dialog#dlg{border:1px solid var(--line);border-radius:18px;background:#0e1824;color:var(--ink);padding:0;width:min(860px,calc(100vw - 48px));max-height:calc(100vh - 48px);overflow:auto;overscroll-behavior:contain;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+dialog#dlg::backdrop{background:rgba(3,7,14,.75);backdrop-filter:blur(4px)}
+.dx{position:sticky;display:block;z-index:10;top:12px;margin:12px 12px -52px auto;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.06);color:var(--ink);font-size:1.3rem;line-height:1;cursor:pointer}
+.dhead{display:flex;gap:26px;align-items:flex-start;padding:36px 64px 8px 32px}
+.dhead .dimg{width:260px;flex:none;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:#0a121b}
+.dhead .dimg img{width:100%;height:100%;object-fit:cover;display:block}
+.dhead h2{font:700 2.2rem/1.1 Fraunces,Georgia,serif;margin:0 0 6px;color:#fff6e0}
+.dhead .by{font-size:1rem;margin-bottom:12px}
+.dhead .hook{font-size:1rem;color:#cfd3dc}
+.credit{font-size:.82rem;color:var(--mute);margin-top:10px}
+.dmain{padding:10px 32px 32px}
+.bigplay{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;padding:18px;border:0;border-radius:12px;background:var(--gold);color:#101722;font:700 1.05rem Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.bigplay svg{width:18px;height:18px}
+.bigplay[aria-pressed=true]{background:transparent;color:var(--gold);border:1.5px solid var(--gold)}
+.vwrap{position:relative;margin-top:14px;border-radius:12px;overflow:hidden;background:#000;display:none}
+.vwrap.on{display:block}
+.vwrap video{width:100%;display:block;transition:filter 60s linear}
+.now{margin:12px 0 0;color:var(--mute);font-size:.88rem;min-height:1.4em}
+.prog{height:4px;border-radius:4px;background:#ffffff18;margin-top:8px;overflow:hidden}.prog i{display:block;height:100%;width:0;background:var(--gold)}
+.box{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-top:14px}
+.boxh{font:600 .72rem Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.ch{font:500 .82rem Inter,sans-serif;color:var(--mute);background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:999px;padding:7px 12px;cursor:pointer}
+.ch[aria-pressed=true]{color:#16110a;background:var(--gold);border-color:var(--gold)}
+.row{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center}
+.row+.row{margin-top:12px}
+.lbl{font-size:.84rem;color:var(--ink);min-width:92px}
+.lbl span{color:var(--mute)}
+.naps{list-style:none;margin:0;padding:0}
+.naps li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid var(--line);font-size:.9rem;cursor:pointer}
+.naps li:first-child{border-top:0}
+.naps li[aria-current=true]{color:var(--gold)}
+.naps li small{color:var(--mute);white-space:nowrap}
+.links{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.links a{font:600 .85rem Inter,sans-serif;text-decoration:none;border-radius:9px;padding:10px 14px;color:var(--ink);border:1px solid var(--line)}
+.links a:hover{border-color:var(--gold);color:var(--gold)}
+@media(max-width:700px){dialog#dlg{margin:0;inset:0;width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;border:0;border-radius:0}.dhead{flex-direction:column;padding:28px 56px 6px 18px;gap:14px}.dhead .dimg{width:100%}.dhead h2{font-size:1.6rem}.dmain{padding:10px 18px 28px}}
+.dhead .hook{display:block!important}
+@media(max-width:560px){.navlinks{gap:12px;font-size:.85rem}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.body{padding:10px}.body h2{font-size:1rem}.hook{display:none}.moon{opacity:.25}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Paws home">Paws</a>
+  <nav class="navlinks" aria-label="Main">
+    <a href="#library">Dogs</a>
+    <a href="#about">About</a>
+    <a id="ytnav" href="#" target="_blank" rel="noopener" hidden>YouTube</a>
+  </nav>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+  <svg class="moon" viewBox="0 0 100 100" aria-hidden="true"><defs><mask id="cm"><rect width="100" height="100" fill="#fff"/><circle cx="66" cy="40" r="36" fill="#000"/></mask></defs><circle cx="46" cy="50" r="38" fill="#f4e6bf" mask="url(#cm)"/></svg>
+  <p class="eyebrow">PAWS</p>
+  <h1>Fall asleep to <em>real dogs</em> sleeping.</h1>
+  <p class="tagline">Long, slow recordings of real dogs breathing, sighing and snoring. Press play and let them do the hard part.</p>
+  <span class="promise"><b>Real dogs only.</b> No AI video or sound, ever.</span>
+</div></section>
+
+<section class="library" id="library"><div class="wrap">
+  <h2 class="library-title">Tonight&rsquo;s Dogs</h2>
+  <label class="sortbar">Sort <select id="sort" aria-label="Sort dogs">
+    <option value="feat">Featured</option><option value="longest">Most naps</option><option value="az">Name A to Z</option>
+  </select></label>
+  <div class="meta"><span id="count" role="status" aria-live="polite"></span><span>Free, no sign-up</span></div>
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty" hidden><b>The first dogs are being filmed.</b>Real dogs take real naps. Check back soon.</div>
+</div></section>
+
+<section class="about" id="about"><div class="wrap aboutgrid">
+  <div>
+    <h3>A library of sleeping dogs</h3>
+    <p>Some people can only fall asleep with a dog snoring at the foot of the bed. Not everyone has one. So we film real dogs taking long naps, clean up the sound, and put them here for you to fall asleep to.</p>
+    <p>Each dog has its own page and a few naps, ten minutes to an hour each. They play back to back, or loop all night. Add soft rain or a fireplace under the dog if you like, and set a sleep timer that fades out gently.</p>
+    <p>Nothing loud: barks, doorbells and jingling collars are cut or faded out before a nap goes up.</p>
+  </div>
+  <div class="real">
+    <h3>Real dogs only</h3>
+    <p>Every dog here is a real dog, filmed by its real owner, and every sound is a real recording of that dog. We never use AI-generated video or sound. Every owner signs a release before their dog appears.</p>
+    <p id="loopnote">Some naps stretch a stretch of quiet breathing with slow crossfades to make it longer. Those are marked <i>looped</i>.</p>
+    <p id="submitwrap" hidden>Have a dog who sleeps like a champion? <br><a class="submit" id="submit" href="#" target="_blank" rel="noopener">Send us your sleeping dog</a></p>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">Paws. Real dogs, really asleep. A sister site of <a href="https://boringassbooks.com" style="color:inherit">Boring Ass Books</a>.</div></footer>
+
+<dialog id="dlg" aria-labelledby="dtitle"><button class="dx" type="button" aria-label="Close">&times;</button><div id="dbody"></div></dialog>
+<audio id="amb" loop preload="none"></audio>
+
+<script>
+/* ---------- Settings ---------- */
+// Where nap media lives: the paws-media-gate Worker in front of the private R2 bucket paws-media.
+// Nap paths in nap-state/index.json are relative to this. Empty = relative to the site (for local testing).
+const MEDIA="";
+const YT_CHANNEL="";      // e.g. "https://www.youtube.com/@..." once the channel exists
+const SUBMIT_URL="";      // the "Send us your sleeping dog" Google Form, once it exists
+
+/* ---------- Dogs ----------
+Each dog:
+  slug      lowercase id, used in URLs and nap-state/index.json
+  n         name                 b  breed            age  age as text ("4 years")
+  h         one-line bio         owner  credit line shown on the page ("Filmed by Sam in Portland")
+  cover     still of the dog asleep, provided by Kevin (dogs/<slug>/cover.jpg). Never generated.
+  added     YYYY-MM-DD           sleepy  1 = sleepiest (Featured sort)
+  yt        optional YouTube link for this dog's long video
+  needsCover  true until Kevin's cover is in place (remove in the same change that adds it)
+  needsNap    true on every new dog; harmless once nap-state lists a finished nap
+A dog shows only when it has Kevin's cover AND at least one finished nap in nap-state/index.json.
+Add ?preview to the URL to see hidden dogs while setting one up.
+*/
+const DOGS=[
+];
+
+/* ---------- State ---------- */
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const PREVIEW=/[?&]preview\b/.test(location.search);
+let NAPS={};   // slug -> [{r, v?, d, t, looped?}]
+const media=p=>/^https?:/.test(p)?p:(MEDIA?MEDIA.replace(/\/$/,"")+"/":"")+p;
+const naps=d=>(NAPS[d.slug]||[]);
+const live=d=>!d.needsCover&&naps(d).length>0;
+const mins=s=>{const m=Math.round(s/60);return m>=60?`${Math.floor(m/60)} h ${m%60?m%60+" min":""}`.trim():`${m} min`};
+const total=d=>naps(d).reduce((a,n)=>a+(n.d||0),0);
+
+/* ---------- Library ---------- */
+function visible(){
+  const list=DOGS.filter(d=>PREVIEW||live(d));
+  const s=$("#sort").value;
+  if(s==="az")list.sort((a,b)=>a.n.localeCompare(b.n));
+  else if(s==="longest")list.sort((a,b)=>total(b)-total(a));
+  else{ // Featured: newest dog pinned first, then sleepiest
+    list.sort((a,b)=>(a.sleepy||99)-(b.sleepy||99));
+    const newest=list.slice().sort((a,b)=>(b.added||"").localeCompare(a.added||""))[0];
+    if(newest){list.splice(list.indexOf(newest),1);list.unshift(newest)}
+  }
+  return list;
+}
+function card(d,i){
+  const t=total(d),hidden=!live(d);
+  const img=d.cover?`<img src="${esc(d.cover)}" alt="${esc(d.n)} asleep" loading="lazy">`:`<span class="ph">${esc(d.n)}</span>`;
+  const badge=hidden?`<span class="badge">Hidden: ${[d.needsCover&&"cover",!naps(d).length&&"nap"].filter(Boolean).join(", ")}</span>`:(i===0&&$("#sort").value==="feat"?`<span class="badge">Newest</span>`:"");
+  return `<article class="card" data-slug="${esc(d.slug)}" tabindex="0" role="button" aria-label="Sleep with ${esc(d.n)}">
+    <div class="cover">${img}${badge}</div>
+    <div class="body"><h2>${esc(d.n)}</h2><p class="by">${esc([d.b,d.age].filter(Boolean).join(", "))}</p>
+    <p class="hook">${esc(d.h)}</p>${t?`<span class="mins">${naps(d).length} nap${naps(d).length>1?"s":""}, ${mins(t)}</span>`:""}</div></article>`;
+}
+function render(){
+  const list=visible();
+  $("#grid").innerHTML=list.map(card).join("");
+  $("#empty").hidden=list.length>0;
+  $("#count").textContent=list.length?`${list.length} dog${list.length>1?"s":""} asleep`:"";
+}
+$("#grid").addEventListener("click",e=>{const c=e.target.closest(".card");if(c)openDog(c.dataset.slug)});
+$("#grid").addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.classList.contains("card")){e.preventDefault();openDog(e.target.dataset.slug)}});
+$("#sort").addEventListener("change",render);
+
+/* ---------- Player ----------
+One <audio> (or <video> in video mode) plays the dog's naps back to back, as one long night.
+Ambient bed plays on a separate looping <audio>, always under the dog. */
+const P={dog:null,i:0,el:null,loop:true,video:false,startedAt:0};
+const au=new Audio();au.preload="metadata";
+let vid=null;
+function cur(){return P.video&&vid?vid:au}
+function src(n){return media(P.video&&n.v?n.v:n.r)}
+function load(i,play){
+  const list=naps(P.dog);if(!list.length)return;
+  P.i=(i+list.length)%list.length;
+  const n=list[P.i],el=cur();
+  el.src=src(n);
+  if(play){const p=el.play();if(p&&p.catch)p.catch(()=>{})}
+  paintNow();setMeta();
+}
+function ended(){
+  const list=naps(P.dog);
+  if(P.i<list.length-1)load(P.i+1,true);
+  else if(P.loop)load(0,true);
+  else{paintPlay(false);ambStop(true)}
+}
+au.addEventListener("ended",ended);
+au.addEventListener("timeupdate",paintProg);
+au.addEventListener("play",()=>{paintPlay(true);onPlay()});
+au.addEventListener("pause",()=>{if(!P.video)paintPlay(false)});
+function onPlay(){if(!P.startedAt)P.startedAt=Date.now();amb.want=true;ambStart();slpArm()}
+function toggle(){
+  const el=cur();
+  if(el.paused){if(!el.src)load(P.i,true);else{const p=el.play();if(p&&p.catch)p.catch(()=>{})}}
+  else{el.pause();ambStop(true)}
+}
+function paintPlay(on){const b=$("#bigplay");if(!b)return;b.setAttribute("aria-pressed",on);b.innerHTML=on?`<svg viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg> Pause`:`<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg> Sleep with ${esc(P.dog.n)}`}
+function paintNow(){
+  const n=naps(P.dog)[P.i];if(!n)return;
+  const e=$("#now");if(e)e.textContent=`Nap ${P.i+1} of ${naps(P.dog).length}: ${n.t||""}`;
+  document.querySelectorAll(".naps li").forEach((li,k)=>li.setAttribute("aria-current",k===P.i));
+}
+function paintProg(){const el=cur(),b=$("#prog");if(b&&el.duration)b.style.width=(100*el.currentTime/el.duration)+"%";dimVideo()}
+function setMeta(){
+  if(!("mediaSession" in navigator)||typeof MediaMetadata==="undefined")return;
+  const d=P.dog,n=naps(d)[P.i];
+  try{navigator.mediaSession.metadata=new MediaMetadata({title:`${d.n}: ${n&&n.t||"asleep"}`,artist:d.b||"",album:"Paws",artwork:d.cover?[{src:new URL(d.cover,location.href).href,sizes:"1200x900",type:"image/jpeg"}]:[]});
+    navigator.mediaSession.setActionHandler("play",toggle);navigator.mediaSession.setActionHandler("pause",toggle);
+    navigator.mediaSession.setActionHandler("nexttrack",()=>load(P.i+1,true));navigator.mediaSession.setActionHandler("previoustrack",()=>load(P.i-1,true));
+  }catch(e){}
+}
+
+/* Video mode: plays the nap's video (with its own cleaned sound) instead of the audio, dimmed.
+   Dims to near black over the first 20 minutes, same as the YouTube renders. */
+function setVideo(on){
+  const was=!cur().paused,t=cur().currentTime||0;
+  cur().pause();P.video=on&&naps(P.dog).some(n=>n.v);
+  $("#vwrap").classList.toggle("on",P.video);
+  document.querySelectorAll("[data-vm]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.vm==="1"===P.video)));
+  const n=naps(P.dog)[P.i];const el=cur();el.src=src(n);
+  el.addEventListener("loadedmetadata",function f(){el.removeEventListener("loadedmetadata",f);try{el.currentTime=Math.min(t,(el.duration||t+1)-1)}catch(e){}},{once:true});
+  if(was){const p=el.play();if(p&&p.catch)p.catch(()=>{})}
+}
+function dimVideo(){
+  if(!P.video||!vid)return;
+  const m=P.startedAt?(Date.now()-P.startedAt)/60000:0;
+  const b=Math.max(.06,.7-(.64*Math.min(1,m/20)));   // 70% brightness at start, ~6% (near black) by 20 min
+  vid.style.filter=`brightness(${b.toFixed(3)})`;
+}
+
+/* ---------- Ambient bed (reused from Boring Ass Books) ----------
+iOS ignores volume on media elements, so it uses pre-attenuated files: _q quiet, _m medium, plain = loud.
+Default is "none": the dog is the sound. The bed always sits under the dog. */
+const AMB=[["none","None"],["rain_gentle","Rain"],["fireplace","Fireplace"],["fan","Fan"],["brown_noise","Brown noise"]];
+const ambEl=$("#amb");
+const amb={cur:localStorage.getItem("paws_amb")||"none",lvl:+(localStorage.getItem("paws_lvl")??0),want:false,canVol:true};
+const AMB_VOL=[.12,.22,.35]; // quiet, medium, loud; all well under the dog
+if(/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1))amb.canVol=false;
+let ambFade=null;
+const ambLevel=()=>AMB_VOL[amb.lvl]||AMB_VOL[0];
+function ambRamp(to,ms,done){
+  clearInterval(ambFade);if(!amb.canVol){if(done)done();return}
+  const from=ambEl.volume,t0=Date.now();
+  ambFade=setInterval(()=>{const k=Math.min(1,(Date.now()-t0)/ms);try{ambEl.volume=Math.max(0,Math.min(1,from+(to-from)*k))}catch(e){}if(k>=1){clearInterval(ambFade);if(done)done()}},50);
+}
+function ambStop(fade){clearInterval(ambFade);if(ambEl.paused)return;if(fade&&amb.canVol)ambRamp(0,1500,()=>ambEl.pause());else ambEl.pause()}
+function ambStart(){
+  clearInterval(ambFade);
+  if(amb.cur==="none"||!amb.want){ambEl.pause();return}
+  const k=amb.cur+(amb.canVol?"":["_q","_m",""][amb.lvl]);
+  if(ambEl.dataset.k!==k){ambEl.src="audio/ambience/"+k+".mp3";ambEl.dataset.k=k}
+  if(amb.canVol)ambEl.volume=0;
+  const p=ambEl.play();if(p&&p.catch)p.catch(()=>{});
+  ambRamp(ambLevel(),2000);
+}
+document.addEventListener("visibilitychange",()=>{if(!document.hidden&&amb.want&&ambEl.paused&&amb.cur!=="none"&&!cur().paused)ambStart()});
+
+/* ---------- Sleep timer: dog and bed fade out together over the last 2 minutes ---------- */
+const FADE=120;
+const slp={mins:+(localStorage.getItem("paws_slp")||0),end:0,t:null};
+function slpLabel(t){const e=$("#slst");if(e)e.textContent=t}
+function slpArm(){
+  clearInterval(slp.t);slp.end=0;const el=cur();try{el.volume=1}catch(e){}
+  if(!slp.mins){slpLabel("(plays until you stop it)");return}
+  if(el.paused){slpLabel("(starts when you press play)");return}
+  slp.end=Date.now()+slp.mins*60000;
+  const tick=()=>{
+    const left=(slp.end-Date.now())/1000,el=cur();
+    if(left<=0){clearInterval(slp.t);el.pause();ambStop(false);try{el.volume=1}catch(e){}slpLabel("(timer finished, goodnight)");return}
+    slpLabel(left>60?`(${Math.ceil(left/60)} min left)`:`(fading out)`);
+    if(left<FADE){const f=left/FADE;try{el.volume=f}catch(e){}if(amb.canVol&&!ambEl.paused){clearInterval(ambFade);try{ambEl.volume=ambLevel()*f}catch(e){}}}
+  };
+  tick();slp.t=setInterval(tick,1000);
+}
+
+/* ---------- Dog popup ---------- */
+const dlg=$("#dlg");
+function openDog(slug,noHash){
+  const d=DOGS.find(x=>x.slug===slug);if(!d)return;
+  if(P.dog===d&&$("#dbody").dataset.slug===slug){if(!dlg.open)dlg.showModal();if(!noHash)history.replaceState(null,"",location.pathname+location.search+"#dog/"+d.slug);return}
+  if(P.dog!==d){cur().pause();ambStop(false);P.dog=d;P.i=0;P.video=false;P.startedAt=0;au.removeAttribute("src")}
+  const list=naps(d),hasV=list.some(n=>n.v);
+  $("#dbody").innerHTML=`
+  <div class="dhead">
+    <div class="dimg">${d.cover?`<img src="${esc(d.cover)}" alt="${esc(d.n)} asleep">`:""}</div>
+    <div><h2 id="dtitle">${esc(d.n)}</h2><p class="by">${esc([d.b,d.age].filter(Boolean).join(", "))}</p>
+    <p class="hook">${esc(d.h)}</p>${d.owner?`<p class="credit">${esc(d.owner)}</p>`:""}</div>
+  </div>
+  <div class="dmain">
+    ${list.length?`<button class="bigplay" id="bigplay" type="button" aria-pressed="false"></button>
+    <div class="vwrap" id="vwrap"><video id="vid" playsinline preload="metadata"></video></div>
+    <p class="now" id="now"></p><div class="prog"><i id="prog"></i></div>
+    <div class="box"><div class="boxh">Settings</div>
+      <div class="row"><span class="lbl">Under the dog</span><div class="chips" id="ambc">${AMB.map(([k,l])=>`<button class="ch" type="button" data-amb="${k}" aria-pressed="${amb.cur===k}">${l}</button>`).join("")}</div></div>
+      <div class="row"><span class="lbl">Bed volume</span><div class="chips">${["Quiet","Medium","Louder"].map((l,k)=>`<button class="ch" type="button" data-lvl="${k}" aria-pressed="${amb.lvl===k}">${l}</button>`).join("")}</div></div>
+      <div class="row"><span class="lbl">Sleep timer <span id="slst"></span></span><div class="chips">${[0,15,30,60,90].map(m=>`<button class="ch" type="button" data-sl="${m}" aria-pressed="${slp.mins===m}">${m?m+" min":"Off"}</button>`).join("")}</div></div>
+      <div class="row"><span class="lbl">After the last nap</span><div class="chips"><button class="ch" type="button" data-loop="1" aria-pressed="${P.loop}">Start over</button><button class="ch" type="button" data-loop="0" aria-pressed="${!P.loop}">Stop</button></div></div>
+      ${hasV?`<div class="row"><span class="lbl">Show</span><div class="chips"><button class="ch" type="button" data-vm="0" aria-pressed="${!P.video}">Sound only</button><button class="ch" type="button" data-vm="1" aria-pressed="${P.video}">Video, dimmed</button></div></div>`:""}
+    </div>
+    <div class="box"><div class="boxh">Naps</div><ul class="naps">${list.map((n,k)=>`<li data-i="${k}"><span>${esc(n.t||"Nap "+(k+1))}${n.looped?" <small>(looped)</small>":""}</span><small>${mins(n.d||0)}</small></li>`).join("")}</ul></div>`
+    :`<p class="now">${esc(d.n)}'s first nap is still being cleaned up.</p>`}
+    <div class="links">${d.yt?`<a href="${esc(d.yt)}" target="_blank" rel="noopener">Watch on YouTube</a>`:""}</div>
+  </div>`;
+  $("#dbody").dataset.slug=slug;
+  vid=$("#vid");
+  if(vid){vid.addEventListener("ended",ended);vid.addEventListener("timeupdate",paintProg);
+    vid.addEventListener("play",()=>{paintPlay(true);onPlay()});vid.addEventListener("pause",()=>{if(P.video)paintPlay(false)})}
+  if(list.length){paintPlay(!cur().paused);paintNow();slpArm();if(P.video)setVideo(true)}
+  if(!dlg.open)dlg.showModal();
+  if(!noHash)history.replaceState(null,"",location.pathname+location.search+"#dog/"+d.slug);
+}
+dlg.addEventListener("click",e=>{
+  if(e.target===dlg||e.target.closest(".dx")){dlg.close();return}
+  const b=e.target.closest("button,li[data-i]");if(!b)return;
+  if(b.id==="bigplay")toggle();
+  else if(b.dataset.amb){amb.cur=b.dataset.amb;localStorage.setItem("paws_amb",amb.cur);press(b);if(!cur().paused)ambStart()}
+  else if(b.dataset.lvl){amb.lvl=+b.dataset.lvl;localStorage.setItem("paws_lvl",amb.lvl);press(b);if(!cur().paused)ambStart()}
+  else if(b.dataset.sl){slp.mins=+b.dataset.sl;localStorage.setItem("paws_slp",slp.mins);press(b);slpArm()}
+  else if(b.dataset.loop){P.loop=b.dataset.loop==="1";press(b)}
+  else if(b.dataset.vm){setVideo(b.dataset.vm==="1")}
+  else if(b.dataset.i){load(+b.dataset.i,true)}
+});
+function press(b){b.parentElement.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b))}
+dlg.addEventListener("close",()=>{history.replaceState(null,"",location.pathname+location.search)}); // the dog keeps sleeping after the popup closes
+function fromHash(){const m=location.hash.match(/^#dog\/([a-z0-9-]+)/);if(m&&DOGS.some(d=>d.slug===m[1]&&(PREVIEW||live(d))))openDog(m[1],true)}
+
+/* ---------- Boot ---------- */
+if(YT_CHANNEL){$("#ytnav").href=YT_CHANNEL;$("#ytnav").hidden=false}
+if(SUBMIT_URL){$("#submit").href=SUBMIT_URL;$("#submitwrap").hidden=false}
+fetch("nap-state/index.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{}).catch(()=>({})).then(j=>{
+  NAPS={};for(const[k,v]of Object.entries(j||{}))NAPS[k]=(v&&v.naps)||[];
+  render();fromHash();
+});
+window.addEventListener("hashchange",fromHash);
+</script>
+</body>
+</html>

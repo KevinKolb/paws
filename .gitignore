@@ -1,0 +1,10 @@
+# Owner releases never go in this repo (it is public). They live in Kevin's private releases folder.
+releases/
+*release*.pdf
+# Raw footage and farm scratch stay on the farm PCs and in R2.
+raw/
+*.mov
+*.MOV
+work/
+__pycache__/
+state.json

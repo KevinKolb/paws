@@ -1,0 +1,15 @@
+User-agent: *
+Disallow: /
+
+# Link-preview bots (not search engines) may read pages so shared links show a card.
+User-agent: Twitterbot
+User-agent: facebookexternalhit
+User-agent: Facebot
+User-agent: LinkedInBot
+User-agent: Slackbot-LinkExpanding
+User-agent: Discordbot
+User-agent: TelegramBot
+User-agent: WhatsApp
+User-agent: redditbot
+Allow: /
+Disallow: /admin/
