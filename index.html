@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#080f18">
+<meta name="theme-color" content="#17110e">
 <meta name="description" content="Fall asleep to real dogs sleeping. Long, slow recordings of real dogs breathing, sighing and snoring. No AI, ever.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Paws">
@@ -11,106 +11,117 @@
 <meta property="og:description" content="Long, slow recordings of real dogs breathing, sighing and snoring. No AI, ever.">
 <meta name="twitter:card" content="summary">
 <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23080f18'/%3E%3Cg fill='%23ead3a2'%3E%3Cellipse cx='32' cy='42' rx='12' ry='10'/%3E%3Cellipse cx='16' cy='28' rx='5' ry='7'/%3E%3Cellipse cx='26' cy='18' rx='5' ry='7'/%3E%3Cellipse cx='38' cy='18' rx='5' ry='7'/%3E%3Cellipse cx='48' cy='28' rx='5' ry='7'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2317110e'/%3E%3Cg fill='%23f2a65a'%3E%3Cellipse cx='32' cy='42' rx='12' ry='10'/%3E%3Cellipse cx='16' cy='28' rx='5' ry='7'/%3E%3Cellipse cx='26' cy='18' rx='5' ry='7'/%3E%3Cellipse cx='38' cy='18' rx='5' ry='7'/%3E%3Cellipse cx='48' cy='28' rx='5' ry='7'/%3E%3C/g%3E%3C/svg%3E">
 <title>Paws: fall asleep to real dogs sleeping</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800;900&display=swap" rel="stylesheet">
 <style>
-/* Night theme, same palette and type as Boring Ass Books. */
-:root{--bg:#080f18;--card:#101a25;--surface:rgba(255,255,255,.04);--line:#ffffff20;--ink:#f5efdf;--mute:#b5bdc8;--gold:#ead3a2;--peri:#b6c8df}
+/* Paws look: a warm, lamp-lit den. Cocoa browns, apricot lamplight, sage, rounded type. Deliberately unlike Boring Ass Books' navy-and-gold serif night sky. */
+:root{--bg:#17110e;--bg2:#211813;--card:#2a1f19;--card2:#33261e;--line:#ffffff14;--ink:#f6ead9;--mute:#c3ad97;--lamp:#f2a65a;--lamp2:#ffcf94;--sage:#9cc3b0;--r:26px}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;color-scheme:dark}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.55;min-height:100vh;overflow-x:hidden;-webkit-font-smoothing:antialiased}
-.wrap{max-width:1440px;margin:0 auto;padding:0 clamp(20px,5vw,76px)}
+body{margin:0;background:radial-gradient(900px 620px at 12% -8%,#4a2c17 0%,rgba(74,44,23,0) 62%),radial-gradient(700px 500px at 100% 30%,#2b2a1f 0%,rgba(43,42,31,0) 60%),var(--bg);color:var(--ink);font-family:Nunito,ui-rounded,"SF Pro Rounded",system-ui,sans-serif;font-size:17px;line-height:1.6;min-height:100vh;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(18px,4vw,48px)}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-:focus-visible{outline:2px solid var(--peri);outline-offset:3px}
-.nav{position:sticky;top:0;z-index:5;background:#080f18f5;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
-.logo{font:500 clamp(1.1rem,2.4vw,1.6rem) Fraunces,Georgia,serif;text-transform:uppercase;letter-spacing:.06em;color:var(--ink);text-decoration:none}
-.navlinks{display:flex;gap:20px;align-items:center}.navlinks a{color:var(--ink);text-decoration:none}.navlinks a:hover{color:var(--gold)}
-.hero{padding:clamp(60px,9vw,130px) 0 60px;background:radial-gradient(ellipse at 82% 30%,#29435c 0%,#142739 24%,transparent 62%),linear-gradient(110deg,#080f18 25%,#101e2d 80%);border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+:focus-visible{outline:3px solid var(--sage);outline-offset:3px}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:84px}
+.logo{display:inline-flex;align-items:center;gap:10px;font-weight:900;font-size:1.6rem;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+.logo svg{width:34px;height:34px;color:var(--lamp)}
+.navlinks{display:flex;gap:8px;align-items:center}
+.navlinks a{color:var(--ink);text-decoration:none;font-weight:700;font-size:.95rem;padding:9px 16px;border-radius:99px;background:#ffffff0a;border:1px solid var(--line)}
+.navlinks a:hover{background:#ffffff16}
+/* Hero: centered, with a slow breathing glow, roughly a resting dog's breath. */
+.hero{position:relative;text-align:center;padding:clamp(56px,9vw,120px) 0 clamp(50px,7vw,90px)}
+.breath{position:absolute;left:50%;top:50%;width:min(560px,90vw);aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(242,166,90,.30) 0%,rgba(242,166,90,.10) 42%,rgba(242,166,90,0) 70%);animation:breathe 5.5s ease-in-out infinite;pointer-events:none}
+@keyframes breathe{0%,100%{transform:translate(-50%,-50%) scale(.92);opacity:.75}45%{transform:translate(-50%,-50%) scale(1.06);opacity:1}}
 .hero .wrap{position:relative}
-.eyebrow{color:var(--gold);letter-spacing:.24em;font-size:.75rem;margin:0 0 20px}
-.hero h1{font:500 clamp(2.6rem,6vw,5.2rem)/1.03 Fraunces,Georgia,serif;letter-spacing:-.025em;margin:0 0 18px;max-width:760px}
-.hero h1 em{font-style:normal;color:var(--gold)}
-.tagline{font:clamp(1.1rem,2.2vw,1.5rem) Fraunces,Georgia,serif;max-width:640px;margin:0 0 26px}
-.promise{display:inline-flex;gap:8px;align-items:center;font-size:.85rem;color:var(--mute);border:1px solid var(--line);border-radius:99px;padding:7px 14px;background:var(--surface)}
-.promise b{color:var(--gold);font-weight:600}
-.moon{position:absolute;right:6%;top:-10px;width:clamp(80px,14vw,160px);opacity:.6;filter:drop-shadow(0 0 30px rgba(242,208,140,.3));pointer-events:none}
+.shh{display:inline-block;font-weight:800;font-size:.8rem;letter-spacing:.3em;text-transform:uppercase;color:var(--lamp);margin:0 0 18px}
+.hero h1{font-weight:900;font-size:clamp(2.8rem,8vw,5.8rem);line-height:.98;letter-spacing:-.04em;margin:0 auto 20px;max-width:900px}
+.hero h1 em{font-style:normal;color:var(--lamp2)}
+.tagline{font-size:clamp(1.05rem,2vw,1.3rem);color:var(--mute);max-width:560px;margin:0 auto 28px}
+.promise{display:inline-flex;gap:10px;align-items:center;font-weight:700;font-size:.92rem;color:#14201b;background:var(--sage);border-radius:99px;padding:10px 18px}
+.promise svg{width:18px;height:18px}
+.zz{display:inline-block;margin-left:2px;color:var(--lamp);font-weight:900;animation:zz 3.2s ease-in-out infinite}
+@keyframes zz{0%,100%{opacity:.35;transform:translateY(2px)}50%{opacity:1;transform:translateY(-4px)}}
 .library{padding:10px 0 70px}
-.library-title{font:500 2rem Fraunces,Georgia,serif;margin:44px 0 0}
-.sortbar{display:flex;align-items:center;gap:8px;margin:14px 0 0;color:var(--mute);font-size:.85rem}
-.sortbar select{font:500 .85rem Inter,sans-serif;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:99px;padding:7px 12px;cursor:pointer}
-.meta{display:flex;justify-content:space-between;align-items:baseline;margin:14px 0;color:var(--mute);font-size:.88rem}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:24px}
-.card{display:flex;flex-direction:column;overflow:hidden;background:var(--card);border:1px solid var(--line);border-radius:12px;cursor:pointer;transition:transform .5s ease,border-color .5s}
-.card:hover{transform:translateY(-3px);border-color:rgba(182,200,223,.45)}
-.cover{position:relative;aspect-ratio:4/3;background:linear-gradient(160deg,#1d3046,#0b1420);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.libhead{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:end;justify-content:space-between;margin-bottom:22px}
+.library-title{font-weight:900;font-size:clamp(1.7rem,3.4vw,2.4rem);letter-spacing:-.03em;margin:0}
+.library-title small{display:block;font-size:.95rem;font-weight:600;letter-spacing:0;color:var(--mute)}
+.sortbar{display:flex;align-items:center;gap:8px;color:var(--mute);font-size:.9rem;font-weight:600}
+.sortbar select{font:700 .9rem Nunito,sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:99px;padding:9px 14px;cursor:pointer}
+.meta{display:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:26px}
+.card{display:flex;flex-direction:column;padding:12px;background:var(--card);border-radius:var(--r);cursor:pointer;box-shadow:0 18px 40px -22px #000;transition:transform .6s ease,background .6s}
+.card:hover{transform:translateY(-4px) rotate(-.4deg);background:var(--card2)}
+.cover{position:relative;aspect-ratio:4/3;border-radius:18px;background:linear-gradient(150deg,#4a3324,#231a14);display:flex;align-items:center;justify-content:center;overflow:hidden}
 .cover img{width:100%;height:100%;object-fit:cover;display:block}
-.cover .ph{font:500 1.4rem Fraunces,Georgia,serif;color:#ffffff55}
-.badge{position:absolute;left:10px;top:10px;font:600 .68rem Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;background:#080f18cc;color:var(--gold);border-radius:99px;padding:4px 9px}
-.body{padding:14px 15px 16px;display:flex;flex-direction:column;gap:3px}
-.body h2{font:700 1.2rem/1.2 Fraunces,Georgia,serif;margin:0}
-.by{color:var(--gold);font-size:.84rem;margin:0}
-.hook{font-size:.86rem;color:var(--mute);margin:4px 0 0}
-.mins{font-size:.75rem;color:var(--peri);margin-top:6px}
-.empty{text-align:center;padding:50px 10px 60px;color:var(--mute);border:1px dashed var(--line);border-radius:14px}
-.empty b{display:block;color:var(--ink);font:500 1.4rem Fraunces,Georgia,serif;margin-bottom:6px}
-.about{border-top:1px solid var(--line);padding:46px 0 56px}
-.aboutgrid{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
-@media(min-width:900px){.aboutgrid{grid-template-columns:1fr 1fr;gap:56px}}
-.about h3{font:500 1.5rem Fraunces,Georgia,serif;margin:0 0 10px}
-.about p{color:var(--mute);margin:0 0 12px;max-width:620px}
-.about .real{border-left:2px solid var(--gold);padding-left:18px}
-.about .real h3{color:var(--gold)}
-.submit{display:inline-block;margin-top:6px;padding:11px 18px;border-radius:8px;background:var(--gold);color:#101722;font-weight:600;text-decoration:none}
-footer{border-top:1px solid var(--line);padding:22px 0 44px;color:#7f8a99;font-size:.82rem}
+.cover .ph{font-weight:900;font-size:1.6rem;color:#ffffff40}
+.badge{position:absolute;left:12px;top:12px;font-weight:800;font-size:.72rem;background:var(--lamp);color:#2a1606;border-radius:99px;padding:5px 11px}
+.body{padding:14px 8px 6px;display:flex;flex-direction:column;gap:2px}
+.body h2{font-weight:900;font-size:1.45rem;letter-spacing:-.02em;line-height:1.15;margin:0}
+.by{color:var(--sage);font-weight:700;font-size:.92rem;margin:0}
+.hook{font-size:.95rem;color:var(--mute);margin:6px 0 0}
+.mins{align-self:flex-start;margin-top:10px;font-weight:800;font-size:.78rem;color:var(--lamp2);background:#f2a65a1f;border-radius:99px;padding:4px 10px}
+.empty{text-align:center;padding:56px 20px 64px;color:var(--mute);background:var(--bg2);border-radius:var(--r)}
+.empty svg{width:56px;height:56px;color:var(--lamp);opacity:.8;margin-bottom:10px}
+.empty b{display:block;color:var(--ink);font-weight:900;font-size:1.5rem;margin-bottom:6px}
+.about{padding:20px 0 70px}
+.aboutgrid{display:grid;gap:22px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:860px){.aboutgrid{grid-template-columns:1.2fr 1fr}}
+.about .panel{background:var(--bg2);border-radius:var(--r);padding:30px 30px 24px}
+.about h3{font-weight:900;font-size:1.6rem;letter-spacing:-.02em;margin:0 0 12px}
+.about p{color:var(--mute);margin:0 0 14px}
+.about .real{background:#9cc3b01a;border:1.5px solid #9cc3b055}
+.about .real h3{color:var(--sage)}
+.submit{display:inline-block;margin-top:8px;padding:12px 20px;border-radius:99px;background:var(--lamp);color:#2a1606;font-weight:800;text-decoration:none}
+footer{padding:26px 0 50px;color:#8f7b68;font-size:.9rem;text-align:center}
+footer a{color:inherit}
 /* Dog popup */
-dialog#dlg{border:1px solid var(--line);border-radius:18px;background:#0e1824;color:var(--ink);padding:0;width:min(860px,calc(100vw - 48px));max-height:calc(100vh - 48px);overflow:auto;overscroll-behavior:contain;box-shadow:0 30px 80px rgba(0,0,0,.6)}
-dialog#dlg::backdrop{background:rgba(3,7,14,.75);backdrop-filter:blur(4px)}
-.dx{position:sticky;display:block;z-index:10;top:12px;margin:12px 12px -52px auto;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.06);color:var(--ink);font-size:1.3rem;line-height:1;cursor:pointer}
-.dhead{display:flex;gap:26px;align-items:flex-start;padding:36px 64px 8px 32px}
-.dhead .dimg{width:260px;flex:none;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:#0a121b}
+dialog#dlg{border:0;border-radius:32px;background:var(--bg2);color:var(--ink);padding:0;width:min(820px,calc(100vw - 40px));max-height:calc(100vh - 40px);overflow:auto;overscroll-behavior:contain;box-shadow:0 40px 90px -20px #000}
+dialog#dlg::backdrop{background:rgba(12,8,6,.78);backdrop-filter:blur(6px)}
+.dx{position:sticky;display:block;z-index:10;top:14px;margin:14px 14px -58px auto;width:44px;height:44px;border-radius:50%;border:0;background:#00000066;color:var(--ink);font-size:1.4rem;line-height:1;cursor:pointer}
+.dhead{display:flex;flex-direction:column;align-items:center;text-align:center;gap:16px;padding:28px 28px 6px}
+.dhead .dimg{width:min(420px,100%);aspect-ratio:4/3;border-radius:24px;overflow:hidden;background:linear-gradient(150deg,#4a3324,#231a14)}
 .dhead .dimg img{width:100%;height:100%;object-fit:cover;display:block}
-.dhead h2{font:700 2.2rem/1.1 Fraunces,Georgia,serif;margin:0 0 6px;color:#fff6e0}
-.dhead .by{font-size:1rem;margin-bottom:12px}
-.dhead .hook{font-size:1rem;color:#cfd3dc}
-.credit{font-size:.82rem;color:var(--mute);margin-top:10px}
-.dmain{padding:10px 32px 32px}
-.bigplay{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;padding:18px;border:0;border-radius:12px;background:var(--gold);color:#101722;font:700 1.05rem Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
-.bigplay svg{width:18px;height:18px}
-.bigplay[aria-pressed=true]{background:transparent;color:var(--gold);border:1.5px solid var(--gold)}
-.vwrap{position:relative;margin-top:14px;border-radius:12px;overflow:hidden;background:#000;display:none}
+.dhead h2{font-weight:900;font-size:2.4rem;letter-spacing:-.03em;line-height:1.05;margin:0 0 4px}
+.dhead .by{font-size:1.02rem;margin-bottom:8px}
+.dhead .hook{font-size:1.05rem;color:var(--mute);max-width:520px;margin:0 auto}
+.credit{font-size:.85rem;color:#8f7b68;margin-top:8px}
+.dmain{padding:10px 28px 32px}
+.bigplay{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;padding:20px;border:0;border-radius:99px;background:var(--lamp);color:#2a1606;font:900 1.15rem Nunito,sans-serif;cursor:pointer;box-shadow:0 14px 34px -14px var(--lamp)}
+.bigplay svg{width:20px;height:20px}
+.bigplay[aria-pressed=true]{background:transparent;color:var(--lamp2);box-shadow:inset 0 0 0 2px var(--lamp)}
+.vwrap{position:relative;margin-top:16px;border-radius:22px;overflow:hidden;background:#000;display:none}
 .vwrap.on{display:block}
 .vwrap video{width:100%;display:block;transition:filter 60s linear}
-.now{margin:12px 0 0;color:var(--mute);font-size:.88rem;min-height:1.4em}
-.prog{height:4px;border-radius:4px;background:#ffffff18;margin-top:8px;overflow:hidden}.prog i{display:block;height:100%;width:0;background:var(--gold)}
-.box{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-top:14px}
-.boxh{font:600 .72rem Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.now{margin:14px 0 0;color:var(--mute);font-weight:600;font-size:.92rem;text-align:center;min-height:1.4em}
+.prog{height:6px;border-radius:6px;background:#ffffff12;margin-top:8px;overflow:hidden}.prog i{display:block;height:100%;width:0;background:var(--lamp);border-radius:6px}
+.box{background:var(--card);border-radius:22px;padding:18px 20px;margin-top:16px}
+.boxh{font-weight:900;font-size:1.05rem;margin-bottom:12px}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
-.ch{font:500 .82rem Inter,sans-serif;color:var(--mute);background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:999px;padding:7px 12px;cursor:pointer}
-.ch[aria-pressed=true]{color:#16110a;background:var(--gold);border-color:var(--gold)}
-.row{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center}
-.row+.row{margin-top:12px}
-.lbl{font-size:.84rem;color:var(--ink);min-width:92px}
-.lbl span{color:var(--mute)}
+.ch{font:700 .86rem Nunito,sans-serif;color:var(--ink);background:#ffffff0d;border:0;border-radius:99px;padding:8px 14px;cursor:pointer}
+.ch:hover{background:#ffffff1a}
+.ch[aria-pressed=true]{color:#14201b;background:var(--sage)}
+.row{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.row+.row{margin-top:14px}
+.lbl{font-weight:700;font-size:.9rem;min-width:140px}
+.lbl span{color:var(--mute);font-weight:600}
 .naps{list-style:none;margin:0;padding:0}
-.naps li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid var(--line);font-size:.9rem;cursor:pointer}
-.naps li:first-child{border-top:0}
-.naps li[aria-current=true]{color:var(--gold)}
-.naps li small{color:var(--mute);white-space:nowrap}
-.links{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
-.links a{font:600 .85rem Inter,sans-serif;text-decoration:none;border-radius:9px;padding:10px 14px;color:var(--ink);border:1px solid var(--line)}
-.links a:hover{border-color:var(--gold);color:var(--gold)}
-@media(max-width:700px){dialog#dlg{margin:0;inset:0;width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;border:0;border-radius:0}.dhead{flex-direction:column;padding:28px 56px 6px 18px;gap:14px}.dhead .dimg{width:100%}.dhead h2{font-size:1.6rem}.dmain{padding:10px 18px 28px}}
-.dhead .hook{display:block!important}
-@media(max-width:560px){.navlinks{gap:12px;font-size:.85rem}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.body{padding:10px}.body h2{font-size:1rem}.hook{display:none}.moon{opacity:.25}}
+.naps li{display:flex;justify-content:space-between;gap:12px;padding:11px 14px;border-radius:14px;font-weight:600;cursor:pointer}
+.naps li:hover{background:#ffffff0a}
+.naps li[aria-current=true]{background:#f2a65a22;color:var(--lamp2)}
+.naps li small{color:var(--mute);white-space:nowrap;font-weight:600}
+.links{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:16px}
+.links a{font-weight:800;font-size:.9rem;text-decoration:none;border-radius:99px;padding:11px 18px;color:var(--ink);background:#ffffff0d}
+.links a:hover{background:#ffffff1a}
+@media(max-width:700px){dialog#dlg{margin:0;inset:0;width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;border-radius:0}.dhead{padding:22px 18px 6px}.dhead h2{font-size:1.9rem}.dmain{padding:10px 16px 28px}.lbl{min-width:0;width:100%}}
+@media(max-width:560px){.promise{font-size:.82rem;padding:9px 14px}.navlinks a{padding:8px 12px;font-size:.85rem}.grid{gap:16px}.logo{font-size:1.35rem}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <header class="nav"><div class="wrap">
-  <a class="logo" href="#top" aria-label="Paws home">Paws</a>
+  <a class="logo" href="#top" aria-label="Paws home"><svg viewBox="0 0 64 64" fill="currentColor" aria-hidden="true"><ellipse cx="32" cy="42" rx="12" ry="10"/><ellipse cx="15" cy="28" rx="5.5" ry="7.5"/><ellipse cx="25.5" cy="17" rx="5.5" ry="7.5"/><ellipse cx="38.5" cy="17" rx="5.5" ry="7.5"/><ellipse cx="49" cy="28" rx="5.5" ry="7.5"/></svg>paws</a>
   <nav class="navlinks" aria-label="Main">
     <a href="#library">Dogs</a>
     <a href="#about">About</a>
@@ -119,41 +130,41 @@ dialog#dlg::backdrop{background:rgba(3,7,14,.75);backdrop-filter:blur(4px)}
 </div></header>
 
 <main id="top">
-<section class="hero"><div class="wrap">
-  <svg class="moon" viewBox="0 0 100 100" aria-hidden="true"><defs><mask id="cm"><rect width="100" height="100" fill="#fff"/><circle cx="66" cy="40" r="36" fill="#000"/></mask></defs><circle cx="46" cy="50" r="38" fill="#f4e6bf" mask="url(#cm)"/></svg>
-  <p class="eyebrow">PAWS</p>
-  <h1>Fall asleep to <em>real dogs</em> sleeping.</h1>
-  <p class="tagline">Long, slow recordings of real dogs breathing, sighing and snoring. Press play and let them do the hard part.</p>
-  <span class="promise"><b>Real dogs only.</b> No AI video or sound, ever.</span>
+<section class="hero"><div class="breath" aria-hidden="true"></div><div class="wrap">
+  <p class="shh">Shh</p>
+  <h1>Dogs <em>sleeping</em>.<br>You next.</h1>
+  <p class="tagline">Long, slow recordings of real dogs breathing, sighing and snoring. Press play, put the phone down, and borrow a dog for the night.</p>
+  <span class="promise"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Real dogs only. No AI video or sound, ever.</span>
 </div></section>
 
 <section class="library" id="library"><div class="wrap">
-  <h2 class="library-title">Tonight&rsquo;s Dogs</h2>
-  <label class="sortbar">Sort <select id="sort" aria-label="Sort dogs">
-    <option value="feat">Featured</option><option value="longest">Most naps</option><option value="az">Name A to Z</option>
-  </select></label>
-  <div class="meta"><span id="count" role="status" aria-live="polite"></span><span>Free, no sign-up</span></div>
+  <div class="libhead">
+    <h2 class="library-title">Who&rsquo;s asleep tonight<span class="zz">z</span><small id="count" role="status" aria-live="polite"></small></h2>
+    <label class="sortbar">Sort <select id="sort" aria-label="Sort dogs">
+      <option value="feat">Featured</option><option value="longest">Most naps</option><option value="az">Name A to Z</option>
+    </select></label>
+  </div>
   <div class="grid" id="grid"></div>
-  <div class="empty" id="empty" hidden><b>The first dogs are being filmed.</b>Real dogs take real naps. Check back soon.</div>
+  <div class="empty" id="empty" hidden><svg viewBox="0 0 64 64" fill="currentColor" aria-hidden="true"><ellipse cx="32" cy="42" rx="12" ry="10"/><ellipse cx="15" cy="28" rx="5.5" ry="7.5"/><ellipse cx="25.5" cy="17" rx="5.5" ry="7.5"/><ellipse cx="38.5" cy="17" rx="5.5" ry="7.5"/><ellipse cx="49" cy="28" rx="5.5" ry="7.5"/></svg><b>The first dogs are being filmed.</b>Real dogs take real naps. Check back soon.</div>
 </div></section>
 
 <section class="about" id="about"><div class="wrap aboutgrid">
-  <div>
-    <h3>A library of sleeping dogs</h3>
-    <p>Some people can only fall asleep with a dog snoring at the foot of the bed. Not everyone has one. So we film real dogs taking long naps, clean up the sound, and put them here for you to fall asleep to.</p>
-    <p>Each dog has its own page and a few naps, ten minutes to an hour each. They play back to back, or loop all night. Add soft rain or a fireplace under the dog if you like, and set a sleep timer that fades out gently.</p>
+  <div class="panel">
+    <h3>Borrow a sleeping dog</h3>
+    <p>Some people sleep best with a dog snoring at the foot of the bed. Not everyone has one. So we film real dogs taking long naps, clean up the sound, and put them here for you.</p>
+    <p>Each dog has a few naps, ten minutes to an hour each. They play back to back, or loop all night. Add soft rain or a fireplace under the dog if you like, and set a sleep timer that fades out gently.</p>
     <p>Nothing loud: barks, doorbells and jingling collars are cut or faded out before a nap goes up.</p>
   </div>
-  <div class="real">
+  <div class="panel real">
     <h3>Real dogs only</h3>
     <p>Every dog here is a real dog, filmed by its real owner, and every sound is a real recording of that dog. We never use AI-generated video or sound. Every owner signs a release before their dog appears.</p>
-    <p id="loopnote">Some naps stretch a stretch of quiet breathing with slow crossfades to make it longer. Those are marked <i>looped</i>.</p>
-    <p id="submitwrap" hidden>Have a dog who sleeps like a champion? <br><a class="submit" id="submit" href="#" target="_blank" rel="noopener">Send us your sleeping dog</a></p>
+    <p id="loopnote">Some naps repeat a stretch of quiet breathing with slow crossfades to make it longer. Those are marked <i>looped</i>.</p>
+    <p id="submitwrap" hidden>Have a dog who sleeps like a champion?<br><a class="submit" id="submit" href="#" target="_blank" rel="noopener">Send us your sleeping dog</a></p>
   </div>
 </div></section>
 </main>
 
-<footer><div class="wrap">Paws. Real dogs, really asleep. A sister site of <a href="https://boringassbooks.com" style="color:inherit">Boring Ass Books</a>.</div></footer>
+<footer><div class="wrap">paws &middot; real dogs, really asleep</div></footer>
 
 <dialog id="dlg" aria-labelledby="dtitle"><button class="dx" type="button" aria-label="Close">&times;</button><div id="dbody"></div></dialog>
 <audio id="amb" loop preload="none"></audio>
@@ -219,7 +230,7 @@ function render(){
   const list=visible();
   $("#grid").innerHTML=list.map(card).join("");
   $("#empty").hidden=list.length>0;
-  $("#count").textContent=list.length?`${list.length} dog${list.length>1?"s":""} asleep`:"";
+  $("#count").textContent=list.length?`${list.length} dog${list.length>1?"s":""} snoozing right now`:"";
 }
 $("#grid").addEventListener("click",e=>{const c=e.target.closest(".card");if(c)openDog(c.dataset.slug)});
 $("#grid").addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.classList.contains("card")){e.preventDefault();openDog(e.target.dataset.slug)}});
@@ -353,7 +364,7 @@ function openDog(slug,noHash){
     ${list.length?`<button class="bigplay" id="bigplay" type="button" aria-pressed="false"></button>
     <div class="vwrap" id="vwrap"><video id="vid" playsinline preload="metadata"></video></div>
     <p class="now" id="now"></p><div class="prog"><i id="prog"></i></div>
-    <div class="box"><div class="boxh">Settings</div>
+    <div class="box"><div class="boxh">Make it yours</div>
       <div class="row"><span class="lbl">Under the dog</span><div class="chips" id="ambc">${AMB.map(([k,l])=>`<button class="ch" type="button" data-amb="${k}" aria-pressed="${amb.cur===k}">${l}</button>`).join("")}</div></div>
       <div class="row"><span class="lbl">Bed volume</span><div class="chips">${["Quiet","Medium","Louder"].map((l,k)=>`<button class="ch" type="button" data-lvl="${k}" aria-pressed="${amb.lvl===k}">${l}</button>`).join("")}</div></div>
       <div class="row"><span class="lbl">Sleep timer <span id="slst"></span></span><div class="chips">${[0,15,30,60,90].map(m=>`<button class="ch" type="button" data-sl="${m}" aria-pressed="${slp.mins===m}">${m?m+" min":"Off"}</button>`).join("")}</div></div>
